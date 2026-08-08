@@ -1,0 +1,110 @@
+{
+  "slug": "health-studio",
+  "host": "health",
+  "title": "Health Studio",
+  "tagline": "Wellness tracking, appointments and records",
+  "description": "## Microservices Used",
+  "editors": [
+    {
+      "category": "Health Editors",
+      "name": "Appointment Editor",
+      "desc": "Scheduling and booking management"
+    },
+    {
+      "category": "Health Editors",
+      "name": "Patient Record Editor",
+      "desc": "Health record documentation"
+    },
+    {
+      "category": "Health Editors",
+      "name": "Prescription Editor",
+      "desc": "Prescription creation and tracking"
+    },
+    {
+      "category": "Health Editors",
+      "name": "Wellness Plan Editor",
+      "desc": "Personalized wellness program design"
+    },
+    {
+      "category": "Health Editors",
+      "name": "Symptom Tracker Editor",
+      "desc": "Daily symptom logging"
+    },
+    {
+      "category": "Health Editors",
+      "name": "Vitals Log Editor",
+      "desc": "Vital sign recording"
+    },
+    {
+      "category": "Health Editors",
+      "name": "Care Plan Editor",
+      "desc": "Treatment/care plan authoring"
+    },
+    {
+      "category": "Health Editors",
+      "name": "Telehealth Session Editor",
+      "desc": "Virtual visit configuration"
+    },
+    {
+      "category": "Health Editors",
+      "name": "Insurance Claim Editor",
+      "desc": "Claim submission and tracking"
+    },
+    {
+      "category": "Health Editors",
+      "name": "Lab Result Editor",
+      "desc": "Lab report entry and review"
+    },
+    {
+      "category": "Health Editors",
+      "name": "Medication Reminder Editor",
+      "desc": "Medication schedule reminders"
+    },
+    {
+      "category": "Health Editors",
+      "name": "Fitness Goal Editor",
+      "desc": "Activity and fitness goal setting"
+    },
+    {
+      "category": "Health Editors",
+      "name": "Nutrition Log Editor",
+      "desc": "Diet and nutrition tracking"
+    },
+    {
+      "category": "Health Editors",
+      "name": "Consent Form Editor",
+      "desc": "Patient consent documentation"
+    },
+    {
+      "category": "Health Editors",
+      "name": "Health Report Editor",
+      "desc": "Summary and progress reports"
+    }
+  ],
+  "services": [
+    [
+      "document",
+      "core"
+    ],
+    [
+      "scheduling",
+      "new"
+    ],
+    [
+      "knowledge",
+      "core"
+    ],
+    [
+      "verification",
+      "new"
+    ],
+    [
+      "billing",
+      "core"
+    ],
+    [
+      "customer",
+      "core"
+    ]
+  ]
+}
